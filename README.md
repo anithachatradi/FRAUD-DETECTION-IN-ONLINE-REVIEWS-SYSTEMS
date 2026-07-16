@@ -38,3 +38,6 @@ Run Flask:
 ```bash
 python app.py
 ```
+## Author
+
+Anitha Chatradi
